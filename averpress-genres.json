@@ -1,0 +1,17 @@
+{
+  "_note": "Жанровете на книгите по списъка на AverPress. Използват се само за books.json, който издателството чете. Книга без запис взима жанровете на поредицата си.",
+  "series": {
+    "the-quibbletown-magical-misadventures": [
+      "humorous-fantasy"
+    ]
+  },
+  "books": {
+    "commander-by-mistake": [
+      "humorous-sf",
+      "military-sf"
+    ],
+    "das-formular-zur-rettung-der-galaxie": [
+      "humorous-sf"
+    ]
+  }
+}
