@@ -1,7 +1,7 @@
 const authorData = {
     "featured": [
         "commander-by-mistake",
-        "the-postal-aether-conspiracy"
+        "the-admiral-and-the-patchman"
     ],
     "meta": {
         "bg": {
