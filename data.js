@@ -108,48 +108,73 @@ const authorData = {
             ]
         },
         {
-            "id": "das-formular-zur-rettung-der-galaxie",
             "i18n": {
-                "en": {
-                    "title": "The Form for Saving the Galaxy",
+                "de": {
+                    "cover": "images/de/DAS_FORMULAR_ZUR_RETTUNG-DE.webp",
+                    "excerpt": "books/de/das-formular-zur-rettung-der-galaxie.md",
                     "genre": "Humorous Science Fiction Space Opera",
+                    "synopsis": "synopsis/de/das-formular-zur-rettung-der-galaxie.txt",
+                    "title": "Das Formular zur Rettung der Galaxie"
+                },
+                "en": {
                     "cover": "images/en/THE_FORM_FOR_Cover.webp",
+                    "excerpt": "books/en/das-formular-zur-rettung-der-galaxie.md",
+                    "genre": "Humorous Science Fiction Space Opera",
                     "published": "2026",
                     "synopsis": "synopsis/en/das-formular-zur-rettung-der-galaxie.txt",
-                    "excerpt": "books/en/das-formular-zur-rettung-der-galaxie.md"
-                },
-                "de": {
-                    "title": "Das Formular zur Rettung der Galaxie",
-                    "genre": "Humorous Science Fiction Space Opera",
-                    "cover": "images/de/DAS_FORMULAR_ZUR_RETTUNG-DE.webp",
-                    "synopsis": "synopsis/de/das-formular-zur-rettung-der-galaxie.txt",
-                    "excerpt": "books/de/das-formular-zur-rettung-der-galaxie.md"
+                    "title": "The Form for Saving the Galaxy"
                 },
                 "fr": {
-                    "title": "Formulaire de sauvetage galactique",
-                    "genre": "Humorous Science Fiction Space Opera",
                     "cover": "images/fr/Formulaire_de_sauvetage-FR.webp",
+                    "excerpt": "books/fr/das-formular-zur-rettung-der-galaxie.md",
+                    "genre": "Humorous Science Fiction Space Opera",
                     "synopsis": "synopsis/fr/das-formular-zur-rettung-der-galaxie.txt",
-                    "excerpt": "books/fr/das-formular-zur-rettung-der-galaxie.md"
+                    "title": "Formulaire de sauvetage galactique"
                 }
             },
+            "id": "das-formular-zur-rettung-der-galaxie",
             "links": [
                 {
-                    "platform": "Draft2Digital",
                     "lang": "EN",
+                    "platform": "Draft2Digital",
                     "url": "https://books2read.com/u/3yqdZe"
                 },
                 {
-                    "platform": "Draft2Digital",
                     "lang": "DE",
+                    "platform": "Draft2Digital",
                     "url": "https://books2read.com/u/bMkzZ5"
                 },
                 {
-                    "platform": "Draft2Digital",
                     "lang": "FR",
+                    "platform": "Draft2Digital",
                     "url": "https://books2read.com/u/ba8Rwa"
                 }
             ]
+        },
+        {
+            "id": "the-admiral-and-the-patchman",
+            "i18n": {
+                "en": {
+                    "title": "The Admiral and the Patchman",
+                    "genre": "Science Fiction, Military, Humorous",
+                    "cover": "images/en/The_Admiral_and_the_Patchman_-_EN.webp",
+                    "published": "4.12.2026",
+                    "synopsis": "synopsis/en/the-admiral-and-the-patchman.txt"
+                }
+            },
+            "links": []
+        },
+        {
+            "id": "sector-sabotage",
+            "i18n": {
+                "en": {
+                    "title": "Sector “Sabotage”",
+                    "genre": "Science Fiction, Humorous",
+                    "cover": "images/en/Sector__Sabotage_-EN.webp",
+                    "synopsis": "synopsis/en/sector-sabotage.txt"
+                }
+            },
+            "links": []
         }
     ],
     "series": [
