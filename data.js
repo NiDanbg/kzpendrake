@@ -156,7 +156,7 @@ const authorData = {
             "i18n": {
                 "en": {
                     "title": "The Admiral and the Patchman",
-                    "genre": "Science Fiction, Military, Humorous",
+                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "cover": "images/en/The_Admiral_and_the_Patchman_-_EN.webp",
                     "published": "4.12.2026",
                     "synopsis": "synopsis/en/the-admiral-and-the-patchman.txt"
@@ -169,7 +169,7 @@ const authorData = {
             "i18n": {
                 "en": {
                     "title": "Sector “Sabotage”",
-                    "genre": "Science Fiction, Humorous",
+                    "genre": "Humor, Military Science Fiction",
                     "cover": "images/en/Sector__Sabotage_-EN.webp",
                     "synopsis": "synopsis/en/sector-sabotage.txt"
                 }
