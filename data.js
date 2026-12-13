@@ -152,29 +152,36 @@ const authorData = {
             ]
         },
         {
+            "i18n": {
+                "en": {
+                    "cover": "images/en/Sector__Sabotage_-EN.webp",
+                    "genre": "Humor, Military Science Fiction",
+                    "synopsis": "synopsis/en/sector-sabotage.txt",
+                    "title": "Sector “Sabotage”"
+                }
+            },
+            "id": "sector-sabotage",
+            "links": []
+        },
+        {
             "id": "the-admiral-and-the-patchman",
             "i18n": {
                 "en": {
                     "title": "The Admiral and the Patchman",
                     "genre": "Humor, Space Opera, Military Science Fiction",
-                    "cover": "images/en/The_Admiral_and_the_Patchman_-_EN.webp",
-                    "published": "4.12.2026",
-                    "synopsis": "synopsis/en/the-admiral-and-the-patchman.txt"
+                    "cover": "images/en/The_Admiral_and_the_Patchman-en.webp",
+                    "published": "12.12.2026",
+                    "synopsis": "synopsis/en/the-admiral-and-the-patchman.txt",
+                    "excerpt": "books/en/the-admiral-and-the-patchman.md"
                 }
             },
-            "links": []
-        },
-        {
-            "id": "sector-sabotage",
-            "i18n": {
-                "en": {
-                    "title": "Sector “Sabotage”",
-                    "genre": "Humor, Military Science Fiction",
-                    "cover": "images/en/Sector__Sabotage_-EN.webp",
-                    "synopsis": "synopsis/en/sector-sabotage.txt"
+            "links": [
+                {
+                    "platform": "Draft2Digital",
+                    "lang": "EN",
+                    "url": "https://books2read.com/u/QZ2nOv"
                 }
-            },
-            "links": []
+            ]
         }
     ],
     "series": [
