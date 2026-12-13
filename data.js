@@ -108,59 +108,59 @@ const authorData = {
             ]
         },
         {
+            "id": "das-formular-zur-rettung-der-galaxie",
             "i18n": {
-                "de": {
-                    "cover": "images/de/DAS_FORMULAR_ZUR_RETTUNG-DE.webp",
-                    "excerpt": "books/de/das-formular-zur-rettung-der-galaxie.md",
-                    "genre": "Humorous Science Fiction Space Opera",
-                    "synopsis": "synopsis/de/das-formular-zur-rettung-der-galaxie.txt",
-                    "title": "Das Formular zur Rettung der Galaxie"
-                },
                 "en": {
+                    "title": "The Form for Saving the Galaxy",
+                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "cover": "images/en/THE_FORM_FOR_Cover.webp",
-                    "excerpt": "books/en/das-formular-zur-rettung-der-galaxie.md",
-                    "genre": "Humorous Science Fiction Space Opera",
                     "published": "2026",
                     "synopsis": "synopsis/en/das-formular-zur-rettung-der-galaxie.txt",
-                    "title": "The Form for Saving the Galaxy"
+                    "excerpt": "books/en/das-formular-zur-rettung-der-galaxie.md"
+                },
+                "de": {
+                    "title": "Das Formular zur Rettung der Galaxie",
+                    "genre": "Humor, Space Opera, Military Science Fiction",
+                    "cover": "images/de/DAS_FORMULAR_ZUR_RETTUNG-DE.webp",
+                    "synopsis": "synopsis/de/das-formular-zur-rettung-der-galaxie.txt",
+                    "excerpt": "books/de/das-formular-zur-rettung-der-galaxie.md"
                 },
                 "fr": {
+                    "title": "Formulaire de sauvetage galactique",
+                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "cover": "images/fr/Formulaire_de_sauvetage-FR.webp",
-                    "excerpt": "books/fr/das-formular-zur-rettung-der-galaxie.md",
-                    "genre": "Humorous Science Fiction Space Opera",
                     "synopsis": "synopsis/fr/das-formular-zur-rettung-der-galaxie.txt",
-                    "title": "Formulaire de sauvetage galactique"
+                    "excerpt": "books/fr/das-formular-zur-rettung-der-galaxie.md"
                 }
             },
-            "id": "das-formular-zur-rettung-der-galaxie",
             "links": [
                 {
-                    "lang": "EN",
                     "platform": "Draft2Digital",
+                    "lang": "EN",
                     "url": "https://books2read.com/u/3yqdZe"
                 },
                 {
-                    "lang": "DE",
                     "platform": "Draft2Digital",
+                    "lang": "DE",
                     "url": "https://books2read.com/u/bMkzZ5"
                 },
                 {
-                    "lang": "FR",
                     "platform": "Draft2Digital",
+                    "lang": "FR",
                     "url": "https://books2read.com/u/ba8Rwa"
                 }
             ]
         },
         {
+            "id": "sector-sabotage",
             "i18n": {
                 "en": {
+                    "title": "Sector “Sabotage”",
+                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "cover": "images/en/Sector__Sabotage_-EN.webp",
-                    "genre": "Humor, Military Science Fiction",
-                    "synopsis": "synopsis/en/sector-sabotage.txt",
-                    "title": "Sector “Sabotage”"
+                    "synopsis": "synopsis/en/sector-sabotage.txt"
                 }
             },
-            "id": "sector-sabotage",
             "links": []
         },
         {
