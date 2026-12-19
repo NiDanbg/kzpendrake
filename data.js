@@ -304,91 +304,179 @@ const authorData = {
                 {
                     "i18n": {
                         "de": {
-                            "cover": "images/de/Das_Syndikat_der_fuhlenden_Tauben-DE-EL.webp",
-                            "excerpt": "books/de/the-sentient-pigeon-syndicate.md",
-                            "genre": "Eine satirische Geschichte über magische Bürokratie",
-                            "synopsis": "synopsis/de/the-sentient-pigeon-syndicate.txt",
-                            "title": "Das Syndikat der fühlenden Tauben"
+                            "cover": "images/de/Die_Verschworung_im_Post-Ather-DE.webp",
+                            "excerpt": "books/de/the-postal-aether-conspiracy.md",
+                            "genre": "Humorvolle Fantasy voller Magie und Papierkram",
+                            "published": "2026",
+                            "synopsis": "synopsis/de/the-postal-aether-conspiracy.txt",
+                            "title": "Die Verschwörung im Post-Äther"
                         },
                         "en": {
-                            "cover": "images/en/The_Sentient_Pigeon_Syndicate-EN-EL.webp",
-                            "excerpt": "books/en/the-sentient-pigeon-syndicate.md",
-                            "genre": "Humorous Cozy Fantasy Adventure",
-                            "synopsis": "synopsis/en/the-sentient-pigeon-syndicate.txt",
-                            "title": "The Sentient Pigeon Syndicate"
-                        },
-                        "es": {
-                            "cover": "images/es/El_Sindicato_de_las_Palomas_Pensantes-ES-EL.webp",
-                            "genre": "Una historia satírica de burocracia mágica",
-                            "synopsis": "synopsis/es/the-sentient-pigeon-syndicate.txt",
-                            "title": "El Sindicato de las Palomas Pensantes"
+                            "cover": "images/en/The-Postal-Aether-Conspiracy-EN.webp",
+                            "excerpt": "books/en/the-postal-aether-conspiracy.md",
+                            "genre": "A Funny Fantasy of Magic and Paperwork",
+                            "published": "2026",
+                            "synopsis": "synopsis/en/the-postal-aether-conspiracy.txt",
+                            "title": "The Postal Aether Conspiracy"
                         },
                         "fr": {
-                            "cover": "images/fr/Le_Syndicat_des_Pigeons_Conscients-FR-EL.webp",
-                            "excerpt": "books/fr/the-sentient-pigeon-syndicate.md",
-                            "genre": "Un conte satirique sur la bureaucratie magique",
-                            "synopsis": "synopsis/fr/the-sentient-pigeon-syndicate.txt",
-                            "title": "Le Syndicat des Pigeons Conscients"
+                            "cover": "images/fr/La_Conspiration_de_lEther_Postal-FR.webp",
+                            "excerpt": "books/fr/the-postal-aether-conspiracy.md",
+                            "genre": "Une fantasy drôle entre magie et paperasse",
+                            "published": "2026",
+                            "synopsis": "synopsis/fr/the-postal-aether-conspiracy.txt",
+                            "title": "La Conspiration de l'Éther Postal"
                         },
                         "it": {
-                            "cover": "images/it/Il_Sindacato_dei_Piccioni_Senzienti-IT-EL.webp",
-                            "excerpt": "books/it/the-sentient-pigeon-syndicate.md",
-                            "genre": "Una satira sulla burocrazia magica",
-                            "synopsis": "synopsis/it/the-sentient-pigeon-syndicate.txt",
-                            "title": "Il Sindacato dei Piccioni Senzienti"
+                            "cover": "images/it/La_Cospirazione_dellEtere_Postale-IT.webp",
+                            "excerpt": "books/it/the-postal-aether-conspiracy.md",
+                            "genre": "Un romanzo fantasy divertente tra magia e scartoffie",
+                            "published": "2026",
+                            "synopsis": "synopsis/it/the-postal-aether-conspiracy.txt",
+                            "title": "La Cospirazione dell'Etere Postale"
                         },
                         "nl": {
-                            "cover": "images/nl/Het_Syndicaat_van_Denkende_Duiven-NL-EL.webp",
-                            "excerpt": "books/nl/the-sentient-pigeon-syndicate.md",
-                            "genre": "Een satirisch verhaal over magische bureaucratie",
-                            "synopsis": "synopsis/nl/the-sentient-pigeon-syndicate.txt",
-                            "title": "Het Syndicaat van Denkende Duiven"
-                        },
-                        "pt": {
-                            "cover": "images/pt/O_Sindicato_dos_Pombos_Sencientes-pt-EL.webp",
-                            "genre": "Um conto satírico sobre burocracia mágica",
-                            "synopsis": "synopsis/pt/the-sentient-pigeon-syndicate.txt",
-                            "title": "O Sindicato dos Pombos Sencientes"
-                        },
-                        "se": {
-                            "cover": "images/se/Det_tankande_duvsyndikatet-SE-EL.webp",
-                            "excerpt": "books/se/the-sentient-pigeon-syndicate.md",
-                            "genre": "En satirisk berättelse om magisk byråkrati",
-                            "synopsis": "synopsis/se/the-sentient-pigeon-syndicate.txt",
-                            "title": "Det Tänkande Duvsyndikatet"
+                            "cover": "images/nl/De_Samenzwering_in_de_Post-Aether-NL.webp",
+                            "excerpt": "books/nl/the-postal-aether-conspiracy.md",
+                            "genre": "Een grappige fantasy vol magie en papierwerk",
+                            "published": "2026",
+                            "synopsis": "synopsis/nl/the-postal-aether-conspiracy.txt",
+                            "title": "De Samenzwering in de Post-Aether"
                         }
                     },
-                    "id": "the-sentient-pigeon-syndicate",
+                    "id": "the-postal-aether-conspiracy",
                     "links": [
                         {
                             "lang": "EN",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0GZNZRXP1"
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/477oag"
                         },
                         {
                             "lang": "DE",
                             "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mYjK0Y"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/4E6aee"
+                            "url": "https://books2read.com/u/4NKKN6"
                         },
                         {
                             "lang": "FR",
                             "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/49E58p"
+                            "url": "https://books2read.com/u/m2pppo"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mVdddP"
                         },
                         {
                             "lang": "IT",
                             "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/3Leeee"
+                        }
+                    ],
+                    "position": 4
+                },
+                {
+                    "id": "the-sentient-pigeon-syndicate",
+                    "i18n": {
+                        "en": {
+                            "title": "The Sentient Pigeon Syndicate",
+                            "genre": "Humorous Cozy Fantasy Adventure",
+                            "cover": "images/en/The_Sentient_Pigeon_Syndicate-EN-EL.webp",
+                            "synopsis": "synopsis/en/the-sentient-pigeon-syndicate.txt",
+                            "excerpt": "books/en/the-sentient-pigeon-syndicate.md"
+                        },
+                        "de": {
+                            "title": "Das Syndikat der fühlenden Tauben",
+                            "genre": "Eine satirische Geschichte über magische Bürokratie",
+                            "cover": "images/de/Das_Syndikat_der_fuhlenden_Tauben-DE-EL.webp",
+                            "synopsis": "synopsis/de/the-sentient-pigeon-syndicate.txt",
+                            "excerpt": "books/de/the-sentient-pigeon-syndicate.md"
+                        },
+                        "fr": {
+                            "title": "Le Syndicat des Pigeons Conscients",
+                            "genre": "Un conte satirique sur la bureaucratie magique",
+                            "cover": "images/fr/Le_Syndicat_des_Pigeons_Conscients-FR-EL.webp",
+                            "synopsis": "synopsis/fr/the-sentient-pigeon-syndicate.txt",
+                            "excerpt": "books/fr/the-sentient-pigeon-syndicate.md"
+                        },
+                        "it": {
+                            "title": "Il Sindacato dei Piccioni Senzienti",
+                            "genre": "Una satira sulla burocrazia magica",
+                            "cover": "images/it/Il_Sindacato_dei_Piccioni_Senzienti-IT-EL.webp",
+                            "synopsis": "synopsis/it/the-sentient-pigeon-syndicate.txt",
+                            "excerpt": "books/it/the-sentient-pigeon-syndicate.md"
+                        },
+                        "nl": {
+                            "title": "Het Syndicaat van Denkende Duiven",
+                            "genre": "Een satirisch verhaal over magische bureaucratie",
+                            "cover": "images/nl/Het_Syndicaat_van_Denkende_Duiven-NL-EL.webp",
+                            "synopsis": "synopsis/nl/the-sentient-pigeon-syndicate.txt",
+                            "excerpt": "books/nl/the-sentient-pigeon-syndicate.md"
+                        },
+                        "es": {
+                            "title": "El Sindicato de las Palomas Pensantes",
+                            "genre": "Una historia satírica de burocracia mágica",
+                            "cover": "images/es/El_Sindicato_de_las_Palomas_Pensantes-ES-EL.webp",
+                            "synopsis": "synopsis/es/the-sentient-pigeon-syndicate.txt"
+                        },
+                        "pt": {
+                            "title": "O Sindicato dos Pombos Sencientes",
+                            "genre": "Um conto satírico sobre burocracia mágica",
+                            "cover": "images/pt/O_Sindicato_dos_Pombos_Sencientes-pt-EL.webp",
+                            "synopsis": "synopsis/pt/the-sentient-pigeon-syndicate.txt"
+                        },
+                        "se": {
+                            "title": "Det Tänkande Duvsyndikatet",
+                            "genre": "En satirisk berättelse om magisk byråkrati",
+                            "cover": "images/se/Det_tankande_duvsyndikatet-SE-EL.webp",
+                            "synopsis": "synopsis/se/the-sentient-pigeon-syndicate.txt",
+                            "excerpt": "books/se/the-sentient-pigeon-syndicate.md"
+                        }
+                    },
+                    "links": [
+                        {
+                            "platform": "Amazon",
+                            "lang": "EN",
+                            "url": "https://www.amazon.com/dp/B0GZNZRXP1"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "DE",
+                            "url": "https://books2read.com/u/mYjK0Y"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "NL",
+                            "url": "https://books2read.com/u/4E6aee"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "FR",
+                            "url": "https://books2read.com/u/49E58p"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "IT",
                             "url": "https://books2read.com/u/4j9Z2o"
                         },
                         {
-                            "lang": "SE",
                             "platform": "Draft2Digital",
+                            "lang": "SE",
                             "url": "https://books2read.com/u/mYjWJo"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "EN",
+                            "url": "https://books2read.com/u/bQrxgd"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "ES",
+                            "url": "https://books2read.com/u/bPqBrR"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "PT",
+                            "url": "https://books2read.com/u/49rZlW"
                         }
                     ],
                     "position": 2
@@ -473,82 +561,14 @@ const authorData = {
                             "platform": "Draft2Digital",
                             "lang": "SE",
                             "url": "https://books2read.com/u/ba1o7P"
-                        }
-                    ],
-                    "position": 3
-                },
-                {
-                    "id": "the-postal-aether-conspiracy",
-                    "i18n": {
-                        "en": {
-                            "title": "The Postal Aether Conspiracy",
-                            "genre": "A Funny Fantasy of Magic and Paperwork",
-                            "cover": "images/en/The-Postal-Aether-Conspiracy-EN.webp",
-                            "published": "2026",
-                            "synopsis": "synopsis/en/the-postal-aether-conspiracy.txt",
-                            "excerpt": "books/en/the-postal-aether-conspiracy.md"
                         },
-                        "de": {
-                            "title": "Die Verschwörung im Post-Äther",
-                            "genre": "Humorvolle Fantasy voller Magie und Papierkram",
-                            "cover": "images/de/Die_Verschworung_im_Post-Ather-DE.webp",
-                            "published": "2026",
-                            "synopsis": "synopsis/de/the-postal-aether-conspiracy.txt",
-                            "excerpt": "books/de/the-postal-aether-conspiracy.md"
-                        },
-                        "fr": {
-                            "title": "La Conspiration de l'Éther Postal",
-                            "genre": "Une fantasy drôle entre magie et paperasse",
-                            "cover": "images/fr/La_Conspiration_de_lEther_Postal-FR.webp",
-                            "published": "2026",
-                            "synopsis": "synopsis/fr/the-postal-aether-conspiracy.txt",
-                            "excerpt": "books/fr/the-postal-aether-conspiracy.md"
-                        },
-                        "it": {
-                            "title": "La Cospirazione dell'Etere Postale",
-                            "genre": "Un romanzo fantasy divertente tra magia e scartoffie",
-                            "cover": "images/it/La_Cospirazione_dellEtere_Postale-IT.webp",
-                            "published": "2026",
-                            "synopsis": "synopsis/it/the-postal-aether-conspiracy.txt",
-                            "excerpt": "books/it/the-postal-aether-conspiracy.md"
-                        },
-                        "nl": {
-                            "title": "De Samenzwering in de Post-Aether",
-                            "genre": "Een grappige fantasy vol magie en papierwerk",
-                            "cover": "images/nl/De_Samenzwering_in_de_Post-Aether-NL.webp",
-                            "published": "2026",
-                            "synopsis": "synopsis/nl/the-postal-aether-conspiracy.txt",
-                            "excerpt": "books/nl/the-postal-aether-conspiracy.md"
-                        }
-                    },
-                    "links": [
                         {
                             "platform": "Draft2Digital",
                             "lang": "EN",
-                            "url": "https://books2read.com/u/477oag"
-                        },
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "DE",
-                            "url": "https://books2read.com/u/4NKKN6"
-                        },
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "FR",
-                            "url": "https://books2read.com/u/m2pppo"
-                        },
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "NL",
-                            "url": "https://books2read.com/u/mVdddP"
-                        },
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "IT",
-                            "url": "https://books2read.com/u/3Leeee"
+                            "url": "https://books2read.com/u/mKaVYB"
                         }
                     ],
-                    "position": 4
+                    "position": 3
                 }
             ],
             "i18n": {
