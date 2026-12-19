@@ -108,77 +108,77 @@ const authorData = {
             ]
         },
         {
-            "id": "das-formular-zur-rettung-der-galaxie",
             "i18n": {
-                "en": {
-                    "title": "The Form for Saving the Galaxy",
+                "de": {
+                    "cover": "images/de/DAS_FORMULAR_ZUR_RETTUNG-DE.webp",
+                    "excerpt": "books/de/das-formular-zur-rettung-der-galaxie.md",
                     "genre": "Humor, Space Opera, Military Science Fiction",
+                    "synopsis": "synopsis/de/das-formular-zur-rettung-der-galaxie.txt",
+                    "title": "Das Formular zur Rettung der Galaxie"
+                },
+                "en": {
                     "cover": "images/en/THE_FORM_FOR_Cover.webp",
+                    "excerpt": "books/en/das-formular-zur-rettung-der-galaxie.md",
+                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "published": "2026",
                     "synopsis": "synopsis/en/das-formular-zur-rettung-der-galaxie.txt",
-                    "excerpt": "books/en/das-formular-zur-rettung-der-galaxie.md"
-                },
-                "de": {
-                    "title": "Das Formular zur Rettung der Galaxie",
-                    "genre": "Humor, Space Opera, Military Science Fiction",
-                    "cover": "images/de/DAS_FORMULAR_ZUR_RETTUNG-DE.webp",
-                    "synopsis": "synopsis/de/das-formular-zur-rettung-der-galaxie.txt",
-                    "excerpt": "books/de/das-formular-zur-rettung-der-galaxie.md"
+                    "title": "The Form for Saving the Galaxy"
                 },
                 "fr": {
-                    "title": "Formulaire de sauvetage galactique",
-                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "cover": "images/fr/Formulaire_de_sauvetage-FR.webp",
+                    "excerpt": "books/fr/das-formular-zur-rettung-der-galaxie.md",
+                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "synopsis": "synopsis/fr/das-formular-zur-rettung-der-galaxie.txt",
-                    "excerpt": "books/fr/das-formular-zur-rettung-der-galaxie.md"
+                    "title": "Formulaire de sauvetage galactique"
                 }
             },
+            "id": "das-formular-zur-rettung-der-galaxie",
             "links": [
                 {
-                    "platform": "Draft2Digital",
                     "lang": "EN",
+                    "platform": "Draft2Digital",
                     "url": "https://books2read.com/u/3yqdZe"
                 },
                 {
-                    "platform": "Draft2Digital",
                     "lang": "DE",
+                    "platform": "Draft2Digital",
                     "url": "https://books2read.com/u/bMkzZ5"
                 },
                 {
-                    "platform": "Draft2Digital",
                     "lang": "FR",
+                    "platform": "Draft2Digital",
                     "url": "https://books2read.com/u/ba8Rwa"
                 }
             ]
         },
         {
-            "id": "sector-sabotage",
             "i18n": {
                 "en": {
-                    "title": "Sector “Sabotage”",
-                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "cover": "images/en/Sector__Sabotage_-EN.webp",
-                    "synopsis": "synopsis/en/sector-sabotage.txt"
+                    "genre": "Humor, Space Opera, Military Science Fiction",
+                    "synopsis": "synopsis/en/sector-sabotage.txt",
+                    "title": "Sector “Sabotage”"
                 }
             },
+            "id": "sector-sabotage",
             "links": []
         },
         {
-            "id": "the-admiral-and-the-patchman",
             "i18n": {
                 "en": {
-                    "title": "The Admiral and the Patchman",
-                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "cover": "images/en/The_Admiral_and_the_Patchman-en.webp",
+                    "excerpt": "books/en/the-admiral-and-the-patchman.md",
+                    "genre": "Humor, Space Opera, Military Science Fiction",
                     "published": "12.12.2026",
                     "synopsis": "synopsis/en/the-admiral-and-the-patchman.txt",
-                    "excerpt": "books/en/the-admiral-and-the-patchman.md"
+                    "title": "The Admiral and the Patchman"
                 }
             },
+            "id": "the-admiral-and-the-patchman",
             "links": [
                 {
-                    "platform": "Draft2Digital",
                     "lang": "EN",
+                    "platform": "Draft2Digital",
                     "url": "https://books2read.com/u/QZ2nOv"
                 }
             ]
@@ -394,67 +394,158 @@ const authorData = {
                     "position": 2
                 },
                 {
+                    "id": "der-wettbewerb-der-fleischfressenden-salate",
                     "i18n": {
-                        "de": {
-                            "cover": "images/de/DER_WETTBEWERB_DER_FLEISCHFRESSENDEN_SALATE-DE_.webp",
-                            "excerpt": "books/de/der-wettbewerb-der-fleischfressenden-salate.md",
-                            "genre": "Ein komischer Fantasy-Krimi",
-                            "synopsis": "synopsis/de/der-wettbewerb-der-fleischfressenden-salate.txt",
-                            "title": "Der Wettbewerb der fleischfressenden Salate"
-                        },
                         "en": {
-                            "cover": "images/en/The_Carnivorous_Lettuce_Competition-EN_.webp",
-                            "excerpt": "books/en/der-wettbewerb-der-fleischfressenden-salate.md",
+                            "title": "The Carnivorous Lettuce Competition",
                             "genre": "A Cozy Comic Fantasy Mystery",
+                            "cover": "images/en/The_Carnivorous_Lettuce_Competition-EN_.webp",
                             "synopsis": "synopsis/en/der-wettbewerb-der-fleischfressenden-salate.txt",
-                            "title": "The Carnivorous Lettuce Competition"
+                            "excerpt": "books/en/der-wettbewerb-der-fleischfressenden-salate.md"
+                        },
+                        "de": {
+                            "title": "Der Wettbewerb der fleischfressenden Salate",
+                            "genre": "Ein komischer Fantasy-Krimi",
+                            "cover": "images/de/DER_WETTBEWERB_DER_FLEISCHFRESSENDEN_SALATE-DE_.webp",
+                            "synopsis": "synopsis/de/der-wettbewerb-der-fleischfressenden-salate.txt",
+                            "excerpt": "books/de/der-wettbewerb-der-fleischfressenden-salate.md"
+                        },
+                        "fr": {
+                            "title": "Le Concours de Laitues Carnivores",
+                            "genre": "Une comédie magique et mystérieuse",
+                            "cover": "images/fr/Le_Concours_de_Laitues_Carnivores-FR.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/fr/der-wettbewerb-der-fleischfressenden-salate.txt",
+                            "excerpt": "books/fr/der-wettbewerb-der-fleischfressenden-salate.md"
+                        },
+                        "it": {
+                            "title": "La Gara delle Lattughe Carnivore",
+                            "genre": "Un mistero fantasy comico",
+                            "cover": "images/it/La_Gara_delle_Lattughe_Carnivore-IT.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/it/der-wettbewerb-der-fleischfressenden-salate.txt",
+                            "excerpt": "books/it/der-wettbewerb-der-fleischfressenden-salate.md"
+                        },
+                        "nl": {
+                            "title": "De Competitie van Vleesetende Sla",
+                            "genre": "Een komisch fantasy-mysterie",
+                            "cover": "images/nl/De_Competitie_van_Vleesetende_Sla-NL.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/nl/der-wettbewerb-der-fleischfressenden-salate.txt",
+                            "excerpt": "books/nl/der-wettbewerb-der-fleischfressenden-salate.md"
+                        },
+                        "se": {
+                            "title": "Tävlingen med Köttätande Sallad",
+                            "genre": "Ett komiskt fantasy-mysterium",
+                            "cover": "images/se/Tavlingen_med_Kottatande_Sallad-SV.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/se/der-wettbewerb-der-fleischfressenden-salate.txt",
+                            "excerpt": "books/se/der-wettbewerb-der-fleischfressenden-salate.md"
                         }
                     },
-                    "id": "der-wettbewerb-der-fleischfressenden-salate",
                     "links": [
                         {
-                            "lang": "EN",
                             "platform": "Amazon",
+                            "lang": "EN",
                             "url": "https://www.amazon.com/dp/B0H6FF3VJY"
                         },
                         {
-                            "lang": "DE",
                             "platform": "Draft2Digital",
+                            "lang": "DE",
                             "url": "https://books2read.com/u/bxV9GJ"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "NL",
+                            "url": "https://books2read.com/u/3kxpqn"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "FR",
+                            "url": "https://books2read.com/u/m2pr97"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "IT",
+                            "url": "https://books2read.com/u/bPWxDY"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "SE",
+                            "url": "https://books2read.com/u/ba1o7P"
                         }
                     ],
                     "position": 3
                 },
                 {
+                    "id": "the-postal-aether-conspiracy",
                     "i18n": {
-                        "de": {
-                            "cover": "images/de/Die_Verschworung_im_Post-Ather-DE.webp",
-                            "excerpt": "books/de/the-postal-aether-conspiracy.md",
-                            "genre": "Humorvolle Fantasy voller Magie und Papierkram",
-                            "published": "2026",
-                            "synopsis": "synopsis/de/the-postal-aether-conspiracy.txt",
-                            "title": "Die Verschwörung im Post-Äther"
-                        },
                         "en": {
-                            "cover": "images/en/The-Postal-Aether-Conspiracy-EN.webp",
-                            "excerpt": "books/en/the-postal-aether-conspiracy.md",
+                            "title": "The Postal Aether Conspiracy",
                             "genre": "A Funny Fantasy of Magic and Paperwork",
+                            "cover": "images/en/The-Postal-Aether-Conspiracy-EN.webp",
                             "published": "2026",
                             "synopsis": "synopsis/en/the-postal-aether-conspiracy.txt",
-                            "title": "The Postal Aether Conspiracy"
+                            "excerpt": "books/en/the-postal-aether-conspiracy.md"
+                        },
+                        "de": {
+                            "title": "Die Verschwörung im Post-Äther",
+                            "genre": "Humorvolle Fantasy voller Magie und Papierkram",
+                            "cover": "images/de/Die_Verschworung_im_Post-Ather-DE.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/de/the-postal-aether-conspiracy.txt",
+                            "excerpt": "books/de/the-postal-aether-conspiracy.md"
+                        },
+                        "fr": {
+                            "title": "La Conspiration de l'Éther Postal",
+                            "genre": "Une fantasy drôle entre magie et paperasse",
+                            "cover": "images/fr/La_Conspiration_de_lEther_Postal-FR.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/fr/the-postal-aether-conspiracy.txt",
+                            "excerpt": "books/fr/the-postal-aether-conspiracy.md"
+                        },
+                        "it": {
+                            "title": "La Cospirazione dell'Etere Postale",
+                            "genre": "Un romanzo fantasy divertente tra magia e scartoffie",
+                            "cover": "images/it/La_Cospirazione_dellEtere_Postale-IT.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/it/the-postal-aether-conspiracy.txt",
+                            "excerpt": "books/it/the-postal-aether-conspiracy.md"
+                        },
+                        "nl": {
+                            "title": "De Samenzwering in de Post-Aether",
+                            "genre": "Een grappige fantasy vol magie en papierwerk",
+                            "cover": "images/nl/De_Samenzwering_in_de_Post-Aether-NL.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/nl/the-postal-aether-conspiracy.txt",
+                            "excerpt": "books/nl/the-postal-aether-conspiracy.md"
                         }
                     },
-                    "id": "the-postal-aether-conspiracy",
                     "links": [
                         {
-                            "lang": "EN",
                             "platform": "Draft2Digital",
+                            "lang": "EN",
                             "url": "https://books2read.com/u/477oag"
                         },
                         {
-                            "lang": "DE",
                             "platform": "Draft2Digital",
+                            "lang": "DE",
                             "url": "https://books2read.com/u/4NKKN6"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "FR",
+                            "url": "https://books2read.com/u/m2pppo"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "NL",
+                            "url": "https://books2read.com/u/mVdddP"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "IT",
+                            "url": "https://books2read.com/u/3Leeee"
                         }
                     ],
                     "position": 4

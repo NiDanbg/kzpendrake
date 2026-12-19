@@ -1,0 +1,53 @@
+CHAPITRE 1
+
+Une semaine après la Révolution Bestiale, Quibbletown avait retrouvé son rythme maladif habituel — cet équilibre fragile entre catastrophe magique et négligence municipale, où les citoyens parvenaient à la fois à s'indigner du hurlement des égouts chantants et à frémir d'angoisse s'ils venaient à se taire. Les ruelles étroites, emmêlées comme les pensées d'un sorcier distrait, croulaient sous les charrettes de fumier. Leurs effluves s'élevaient avec cette même dignité trompeuse qu'arbore un marchand ambulant vantant les mérites d'une baguette magique « à peine servie ». Les réverbères clignotaient d'une lueur violette, entretenant l'illusion qu'ils ne s'étaient pas éteints des heures durant la veille, en raison d'un remplacement planifié de leur éternité. Les égouts entonnaient quelque chose à mi-chemin entre l'hymne et la plainte contre une ex-épouse. L'air avait un arrière-goût d'ozone, de pain grillé et de cette nervosité si particulière qui s'empare de la ville dès que la délégation des trolls se met à compter les jours.
+Six jours et onze heures avant l'invasion des citrouilles. Ce calcul appartenait à Granit, qui avait dissimulé un sablier miniature dans sa poche intérieure et le secouait toutes les heures avec le même abattement qu'un greffier cochant les jours le séparant de la fin de ses congés.
+Dans l'arrière-salle de La Taverne du Sortilège Tordu — un établissement se faisant passer aux yeux du monde pour un salon de thé, mais servant de planque et d'entrepôt pour illusions errantes à son cercle restreint — siégeaient quatre conspirateurs et le Dragonneau. La pièce s'avérait si exiguë que, lorsque Granit se levait, il risquait de briser le sortilège de silence fixé au plafond. Félix, dont les lunettes paraissaient aujourd'hui d'une presbytie surnaturelle, avait bricolé une maquette de la place centrale à l'aide de miettes, de bouchons et de deux cristaux magiques d'occasion, dont Mira taisait obstinément la provenance.
+— La citrouille, annonça Félix en désignant un bouchon jaune citron au centre de la maquette, pourrait débouler par le nord via le fleuve, passer par la porte de la ville ou, si les mauvais présages s'acharnent, atterrir directement sur la Vieille Place. Je parie sur la porte.
+— Je ne parie pas, le coupa Mira, qui siégeait dos à la porte par déformation professionnelle. Je planifie.
+— Et que planifies-tu ? demanda Wilfred « Willy » Spellburn.
+Ce matin-là, sa chevelure ressemblait à un nid dans lequel un pigeon n'aurait pas seulement raté son entreprise architecturale, mais aurait manifestement invité des amis pour un saccage collectif. Sur son épaule, le Dragonneau — dépourvu de nom et arborant un insigne en cuivre roussi qu'il refusait catégoriquement de restituer — rongeait un morceau de fromage fumé avec une concentration extrême.
+— Je compte découvrir qui tire les ficelles du Troisième Conseiller, déclara Mira, avant que les citrouilles ne décident à ma place.
+Tibbles, arrivé une heure plus tôt en compagnie de trois chats invisibles et d'une humeur vacillant aux limites de l'excentricité, fit une remarque d'une voix qui sautait de tonalité en tonalité tel un escalier bancal :
+— Sir Peluchon s'indigne que vous l'appeliez « le Troisième Conseiller ». Il tient à la terminologie et suggère « cette crapule dont l'univers refuse de retenir le nom ». La deuxième chatte est d'accord. La troisième n'a pas d'opinion — elle n'en a jamais. Je commence à soupçonner que la troisième chatte est une métaphore.
+— Sir Peluchon a raison, intervint Archibald depuis le rebord d'une tasse de thé. Il retirait délicatement de son bec une miette qui l'incommodait par son agencement inesthétique. — Mais « crapule » sonne bien trop faible. Je propose « individu outrancier qui repasse probablement sa toge avec un sortilège », sachant que la guilde interdit formellement le repassage sans le Formulaire neuf-E.
+Le Dragonneau lâcha un mince filet de fumée d'une teinte oscillant entre le vert et la vexation, puis reprit son fromage.
+À cet instant, la porte grinça de cette manière qui, à Quibbletown, annonçait soit une crise, soit une facture impayée. Granit fit son entrée. Bien qu'il dût incliner la tête de dix-neuf degrés pour ne pas accrocher le sortilège de silence, il emplit la pièce de la présence d'un massif rocheux.
+— Six jours, gronda-t-il. Dix heures. Cinquante-trois minutes.
+— Tu as quarante secondes de retard, fit remarquer Archibald.
+Granit le foudroya d'un regard minéral — pas tout à fait une insulte, plutôt un rappel que les pigeons de Quibbletown constituaient désormais une espèce douée de raison et étaient justiciables devant la loi. Il sortit son carnet — un tome volumineux qui semblait exténué par un usage aussi fréquent qu'impitoyable — et tapota la page de son crayon.
+— Amende pour critique de la ponctualité d'un troll, annonça-t-il. Une chèvre. Susceptible d'appel.
+Archibald se hérissa, et deux plumes tombèrent sur le côté dans un geste théâtral devenu sa marque de fabrique. Il ne put répliquer, car Félix, blêmi jusqu'à prendre la couleur de ses verres, pointa le doigt vers la fenêtre.
+— Nous avons un facteur, dit Félix. Il apporte une notification. C'est mauvais signe.
+À Quibbletown, les notifications étaient livrées par une espèce singulière de parchemins magiques. Si on les ignorait, ils se mettaient à traquer le destinataire — une règle instaurée après l'incident où une amende avait poursuivi le greffier de la ville jusque dans son bain pour lui réciter ses infractions devant un public inopportun.
+Le parchemin se glissa sous la porte avec une légère déception, s'ouvrit en son centre avec un claquement et clama distinctement :
+— Grand concours magique de jardinage, proclamé par le Conseil Municipal Unifié, en collaboration avec la Guilde des Mages et sous le parrainage du Département des Activités Culturelles restauré. Dans six jours, sur la place centrale. Toutes les variétés de flore magique sont admises, y compris — pour la première fois dans l'histoire — la catégorie « Citrouilles », officiellement reconnue suite à la proposition d'un donateur anonyme.
+Le parchemin se tut, comme s'il soupesait la chose, puis ajouta d'une voix plus basse :
+— Le donateur anonyme a également fourni la dotation du prix.
+Un silence s'abattit, dans lequel même les bruits ambiants se sentirent déplacés.
+— Six jours, dit Félix.
+— Six jours, répéta Mira.
+— Citrouille. Catégorie. Nouvelle, articula Granit, chaque mot lui coûtant une souffrance visible.
+Le Dragonneau leva la tête et renifla un nuage de fumée qui prit un instant la forme d'une petite citrouille, ou peut-être celle d'un fonctionnaire municipal surpris.
+— Ce n'est pas un concours, conclut Mira. C'est une couverture.
+— Exactement, croassa Archibald. Conscient d'avoir employé un mot qu'il répudiait d'ordinaire, il ajouta : — C'est-à-dire que je m'associe à la suspicion professionnelle de Mira avec tout mon respect académique et sans la moindre once de sarcasme.
+— Un donateur anonyme, murmura Félix. À Quibbletown ? Impossible.
+Dans cette ville, les donateurs anonymes se rencontraient aussi souvent que les inspecteurs de stationnement désintéressés. Ils n'apparaissaient que sur des armoiries officielles que personne ne déchiffrait. Quand quelqu'un finançait un concours anonymement, dix fois sur dix, il s'avérait qu'il nourrissait des ambitions politiques, des obsessions religieuses ou — le plus fréquemment — une vieille rancune liée à une recette de soupe primée deux décennies plus tôt.
+— Tibbles, le coupa Mira avec une acuité martiale, il est temps de séparer le silence du brassage de vent. Sir Peluchon sait-il quelque chose sur ce concours ?
+Tibbles plissa les yeux et pencha la tête. Il écouta trois voix invisibles, puis dévisagea les autres avec une pointe de déception.
+— Sir Peluchon affirme que la piste de cette crapule était froide depuis cinq jours. Depuis hier soir, cependant, elle s'est réchauffée. Il marqua une pause. — Et elle empeste la citrouille.
+— Merveilleux.
+— Moi, intervint Willy, je pense que nous devrions participer au concours.
+Tous le dévisagèrent.
+Dans la voix narrative de Quibbletown, il existait une unité de silence spécifique, baptisée par les chroniqueurs de la ville la « seconde quibbletownienne ». Elle durait approximativement trois secondes ordinaires, gorgées d'un scepticisme collectif si intense que le temps lui-même commençait à s'excuser de s'écouler.
+— Écoutez, lâcha Willy avant que Mira ne l'interrompe avec l'une de ces expressions dont elle avait le secret, capables de tuer toute pensée dans l'œuf. Si quelqu'un essaie d'introduire quelque chose en ville sous le couvert du jardinage, nous ne pouvons pas rester sur la touche. Madame Pickleton m'a déjà demandé de l'aider avec ses laitues — elles flétrissent, elle est au bord de la crise de nerfs, et le concours est dans six jours. Si j'entre dans son jardin, je serai directement sur le terrain. Si je provoque suffisamment de chaos, notre donateur anonyme s'occupera de moi au lieu d'ourdir ses plans.
+— Voilà, intervint Archibald, la première pensée stratégiquement viable que j'entends sortir de ton bec.
+— Voilà, ajouta Granit, ce qui sonne comme au moins quatre amendes.
+— Ce n'est pas mal, nota lentement Mira avec l'intonation d'un joueur professionnel réalisant que son adversaire vient de dévoiler ses cartes par accident. Attends. Elle regarda Willy avec un mélange de stupeur et d'approbation réticente. — Qui es-tu et qu'as-tu fait de Willy Spellburn ?
+— Je suis fatigué de m'excuser, répondit Willy. Sa voix résonna avec plus d'assurance qu'il ne l'avait escompté, et l'espace d'un instant, il s'en surprit lui-même. — Le mois dernier, lors de l'incident avec Le Parcmètre, j'ai compris une chose. Le chaos que je parviens à semer n'est pas une erreur. C'est un outil. Les guildes tiennent à l'ordre parce qu'elles peuvent le contrôler. Le chaos, en revanche, leur échappe. Il prit une inspiration. — Madame Pickleton veut un coup de fouet pour ses laitues. Elle l'aura.
+Le Dragonneau exhala un jet de fumée approbateur d'une couleur qui suggérait soit de la fierté, soit une réaction singulière de son système digestif après la portion de fromage fumé.
+— Qu'il en soit ainsi, trancha Mira. Willy, occupe-toi des laitues. Moi, je file sur la piste de la citrouille. Tibbles — au Conseil. Félix — au marché. Archibald — chez les pigeons.
+Granit leva son crayon.
+— Je ne demanderai pas quelle est ma tâche, dit-il. Je la connais.
+— Des amendes ? demanda Willy.
+— Des amendes, confirma Granit. Préventives. Il prononça cela avec ce même triomphe minéral avec lequel il aurait annoncé la fin du monde.
